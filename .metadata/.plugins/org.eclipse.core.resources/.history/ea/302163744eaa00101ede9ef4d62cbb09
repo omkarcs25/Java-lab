@@ -1,9 +1,0 @@
-package java;
-
-public class quadratic_equ {
-
-	public static void main(String[] args) {
-		
-	}
-
-}
