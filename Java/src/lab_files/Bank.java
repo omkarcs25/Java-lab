@@ -33,7 +33,6 @@ public class Bank {
 	// Savings
 	static class SavAcct extends Account {
 		static final double IR = 5.0;
-
 		SavAcct(String n, int a, double b) {
 			super(n, a, "Savings", b);
 		}
@@ -95,7 +94,7 @@ public class Bank {
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 		System.out.print("Customer name: ");
-		sc.nextLine(); // to consume newline if needed
+		sc.next(); // to consume newline if needed
 		String name = sc.nextLine();
 		System.out.print("Account number: ");
 		int accNo = sc.nextInt();
